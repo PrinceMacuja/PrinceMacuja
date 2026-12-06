@@ -10,8 +10,6 @@
 
 🔭 I’m currently working on myself. Haha😄
 
-🎓 Currently a 3rd year college student.
-
 🎯 My goals is to be a Software Engineer.
 
 <!--
