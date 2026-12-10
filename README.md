@@ -12,6 +12,13 @@
 
 🔭 I’m currently working on myself. Haha😄
 
+🎯 Short-term goal: Full-Stack Web Developer
+
+📈 Medium-term goal: Software Engineer
+
+🛡️ Long-term goal: Cybersecurity Specialist
+
+
 <!--
 **PrinceMacuja/PrinceMacuja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
