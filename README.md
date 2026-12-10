@@ -10,8 +10,6 @@
 
 🔭 I’m currently working on myself. Haha😄
 
-🎯 My goals is to be a Software Engineer.
-
 <!--
 **PrinceMacuja/PrinceMacuja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
