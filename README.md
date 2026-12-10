@@ -4,7 +4,9 @@
 
 🌱 I’m currently learning Full Stack Web Development.
 
-💻 I’m currently mastering html, css and js, git and github.
+🧑‍💻 HTML, CSS, JS
+
+🖥️ VSCode, Visual Studio, Sublime, Codepen
 
 📫 How to reach me: You can send me an email to princemacuja@gmail.com if you have a project that you want me to help you with.
 
