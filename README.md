@@ -4,7 +4,11 @@
 
 🌱 I’m currently learning Full Stack Web Development.
 
-🧑‍💻 HTML, CSS, JS
+🧑‍💻 HTML, CSS, JS, Java, C#
+
+🔄 Git, Github
+
+💾 SQLight, PostgresSQL, TPL, MongoDB
 
 🖥️ VSCode, Visual Studio, Sublime, Codepen
 
