@@ -8,7 +8,7 @@
 
 🔄 Git, Github
 
-💾 SQLight, PostgresSQL, TPL, MongoDB
+💾 SQLight, PostgresSQL, MongoDB
 
 🖥️ VSCode, Visual Studio, Sublime, Codepen
 
